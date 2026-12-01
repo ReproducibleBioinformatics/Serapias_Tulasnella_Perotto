@@ -1,7 +1,7 @@
 FROM ghcr.io/reproduciblebioinformatics/bioinfo:latest
 
 USER root
-
+ 
 ARG PYVER=3.11.11
 
 RUN apt-get update && apt-get install -y --no-install-recommends \

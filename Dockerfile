@@ -36,7 +36,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     python3-pip \
     python3-dev \
     && apt-get clean \
-    && rm -rf /var/lib/lists/*
+    && rm -rf /var/lib/apt/lists/*
 
 # Install cutadapt and multiqc using pip
 RUN pip3 install --no-cache-dir cutadapt multiqc --break-system-packages
